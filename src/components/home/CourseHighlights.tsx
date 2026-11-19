@@ -15,6 +15,7 @@ export async function CourseHighlights() {
         <AdminCourseToolbar source={source} />
         <CourseCarousel courses={featured} />
       </Container>
+      
     </section>
   );
 }
