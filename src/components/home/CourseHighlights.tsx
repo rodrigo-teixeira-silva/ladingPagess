@@ -11,9 +11,11 @@ export async function CourseHighlights() {
   return (
     <section id="cursos" className="courses-section section-space">
       <Container>
+
         <SectionHeading title="Cursos em Destaque" />
         <AdminCourseToolbar source={source} />
         <CourseCarousel courses={featured} />
+        
       </Container>
       
     </section>
