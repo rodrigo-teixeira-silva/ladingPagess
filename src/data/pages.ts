@@ -25,10 +25,12 @@ const simpleFields: PageField[] = [
 
 function simplePage(id: string, extra: PageField[] = [], extraDefaults: Record<string, string> = {}): PageDefinition {
   const page = publicPages[id];
+  const title = page?.title ?? id;
+  const description = page?.description ?? '';
   return {
-    name: page.title,
+    name: title,
     fields: [...simpleFields, ...extra],
-    defaults: { title: page.title, body: page.description, ...extraDefaults },
+    defaults: { title, body: description, ...extraDefaults },
   };
 }
 
